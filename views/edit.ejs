@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit Username</title>
+</head>
+<body>
+    <h2> You are about to change the user: " <%=user.userName  %> "</h2>
+    <form action="/user/<%=user.id%>?_method=PATCH" method="post">
+        <input name="uName" type="text" placeholder="<%=user.userName  %>">
+        <input name="pass" type="password" name="password">
+        <button>Edit</button>
+    </form>
+    
+</body>
+</html>
